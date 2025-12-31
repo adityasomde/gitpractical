@@ -1,0 +1,14 @@
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+.vscode/
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+*.log
+.qwen/
